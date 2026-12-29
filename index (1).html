@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bekzod va Shalola: to‘y taklifnomasi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--a:#f4efe6;--s:#56644c;--p:#e9b7a0;--i:#23281f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--a);color:var(--i);font:400 1rem/1.7 Manrope,sans-serif;text-align:center;overflow-x:hidden}
+section{min-height:100svh;max-width:480px;margin:auto;padding:56px 24px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px}
+h1,h2,.serif{font-family:"Playfair Display",Georgia,serif;font-weight:500}
+h1{font-size:clamp(4rem,21vw,6.2rem);line-height:.95;font-style:italic;color:var(--s)}
+h1 small{display:block;font-size:2rem;color:#b9735a;margin:8px}
+h2{font-size:2.2rem;line-height:1.2}
+.tag{letter-spacing:.4em;text-transform:uppercase;font-size:.75rem}
+.sun{width:190px;height:95px;border-radius:190px 190px 0 0;background:var(--p)}
+.down{animation:b 1.5s infinite;font-size:2rem;text-decoration:none;color:var(--s)}@keyframes b{50%{transform:translateY(10px)}}
+.dark{max-width:none;background:var(--s);color:var(--a);border-radius:48px 48px 0 0}
+.dark>p{max-width:420px}
+.scratch{position:relative;width:300px;max-width:100%;height:170px;border-radius:24px;overflow:hidden;background:#fff;display:grid;place-content:center}
+.scratch b{font:500 2.4rem "Playfair Display",serif;color:var(--s)}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer}
+.row{display:flex;gap:10px}.row div{width:72px;padding:14px 0;border-radius:40px;background:#fff;font-size:.75rem}.row b{display:block;font-size:1.5rem}
+.btn{background:var(--i);color:#fff;border:0;border-radius:50px;padding:15px 30px;font:700 1rem Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.ticket{width:100%;background:#fff;color:var(--i);border-radius:28px;padding:28px 14px;border-top:14px solid var(--p)}
+.num{font-size:clamp(1.2rem,6.5vw,1.7rem);font-weight:700;white-space:nowrap;user-select:all;border-block:2px dashed #ccc;padding:14px 0;margin:14px 0}
+.show{opacity:0;transform:translateY(40px);transition:.8s}.show.in{opacity:1;transform:none}
+
+:root{--a:#fff5df;--s:#0c6e6a;--p:#e0a526;--i:#3a0d2e}
+body{background:var(--atlas) repeat;background-size:240px;animation:flow 30s linear infinite;padding:0 14px}
+@keyframes flow{to{background-position:0 960px}}
+section,.dark{min-height:0;max-width:460px;margin:90px auto;padding:70px 20px 44px;background:var(--a);color:var(--i);border:6px double #e0a526;border-radius:230px 230px 24px 24px;box-shadow:0 0 0 6px #7a0f4a,0 20px 40px #0008;position:relative}
+section:first-of-type{margin-top:24px;min-height:calc(100svh - 48px)}
+section::after{content:"❖ ❖ ❖";color:#b5174f;letter-spacing:12px}
+h1{color:#b5174f}h1 small{color:var(--s)}h2{color:var(--s)}
+.suz{width:220px;height:220px;flex:none;animation:spin 40s linear infinite}.mini{width:110px;height:110px}
+@keyframes spin{to{rotate:360deg}}
+.btn{background:linear-gradient(90deg,#b5174f,#7a0f4a,#b5174f);background-size:200%;animation:gl 3s linear infinite;border:2px solid #e0a526}
+@keyframes gl{to{background-position:200%}}
+.row div{border:2px solid #e0a526;animation:fl 2.4s ease-in-out infinite}.row div:nth-child(even){animation-delay:1.2s}
+@keyframes fl{50%{translate:0 -8px}}
+.ticket{border:3px solid #e0a526;border-top:14px solid #b5174f}
+.scratch{border:4px solid #e0a526}
+.show{transform:scale(.6) translateY(60px)}.show.in{transform:none}
+.f{position:fixed;top:-30px;z-index:9;pointer-events:none;font-size:18px;color:#e0a526;animation:dn linear infinite}
+@keyframes dn{to{transform:translateY(110vh) rotate(600deg)}}
+.curt{position:fixed;top:0;bottom:0;width:51%;z-index:20;background:var(--atlas);background-size:240px;border-inline:5px solid #e0a526;transition:transform 1.6s ease-in-out}
+#open{position:fixed;z-index:21;left:50%;top:50%;translate:-50% -50%;width:170px;height:170px;border-radius:50%;background:#7a0f4a;color:#ffe9a8;border:6px double #e0a526;font:italic 1.5rem "Playfair Display",serif;cursor:pointer;animation:fl 2s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.f{display:none}}
+</style></head><body><div class="curt" id="l" style="left:0"></div><div class="curt" id="r" style="right:0"></div><button id="open">Taklifnomani ochish</button>
+<section>
+  <p class="tag">Nikoh to‘yi</p><svg class="suz" viewBox="-100 -100 200 200"></svg>
+  <h1>Bekzod<small>&amp;</small>Shalola</h1>
+  <a class="down" href="#t" aria-label="Pastga">↓</a>
+</section>
+<section class="dark" id="t">
+  <svg class="suz mini" viewBox="-100 -100 200 200"></svg><h2 class="show">Aziz mehmonimiz!</h2>
+  <p class="show">Farzandimiz Bekzod va kelinimiz Shalolaning nikoh to‘yi munosabati bilan yoziladigan dasturxonimizning aziz mehmoni bo‘lishga Sizni oilangiz bilan lutfan taklif etamiz.</p>
+  <p class="show">Hurmat ila, kuyovning ota-onasi<br><b>Sabirova Guli va Saborov Baxtiyor</b></p>
+</section>
+<section>
+  <svg class="suz mini" viewBox="-100 -100 200 200"></svg><h2 class="show">Baxtli kunimizni oching</h2>
+  <p>Barmog‘ingiz bilan qirib ko‘ring</p>
+  <div class="scratch"><b>10-yanvar</b><span>2027-yil, yakshanba, 18:00</span><canvas id="c" width="300" height="170"></canvas></div>
+  <div class="row" id="row"></div>
+</section>
+<section class="dark">
+  <svg class="suz mini" viewBox="-100 -100 200 200"></svg><h2 class="show">Uchrashuv joyi</h2>
+  <p class="show">To‘yxonaga yo‘lni xaritadan ko‘ring.</p>
+  <a class="btn show" href="https://maps.app.goo.gl/aUcXNMwsHHAV1uMo7" target="_blank" rel="noopener">📍 Xaritani ochish</a>
+</section>
+<section>
+  <svg class="suz mini" viewBox="-100 -100 200 200"></svg><h2 class="show">To‘yona</h2>
+  <p class="show">Eng katta sovg‘a tashrifingizdir. To‘yona yo‘llamoqchi bo‘lsangiz:</p>
+  <div class="ticket show"><p>Karta egasi: <b>Rajabov Dilmurod</b></p><p class="num" id="num">5614 6868 1101 7600</p><button class="btn" id="copy">Nusxalash</button></div>
+  <p class="serif" style="font-size:1.8rem">Sizni kutamiz!</p>
+</section>
+<script>
+const $=i=>document.getElementById(i);
+const io=new IntersectionObserver(a=>a.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.2});
+document.querySelectorAll('.show').forEach(e=>io.observe(e));
+const c=$('c'),x=c.getContext('2d');x.fillStyle='#e0a526';x.fillRect(0,0,300,170);x.fillStyle='#23281f';x.font='700 20px sans-serif';x.textAlign='center';x.fillText('✨ Shu yerni qiring ✨',150,92);
+x.globalCompositeOperation='destination-out';let down=false,k=0;
+function rub(e){if(!down)return;const r=c.getBoundingClientRect();x.beginPath();x.arc((e.clientX-r.left)*300/r.width,(e.clientY-r.top)*170/r.height,24,0,7);x.fill();if(++k>45)c.remove()}
+c.onpointerdown=e=>{down=true;rub(e)};c.onpointermove=rub;onpointerup=()=>down=false;
+const T=new Date('2027-01-10T18:00:00+05:00');
+function tick(){let s=Math.max(0,(T-Date.now())/1000|0);$('row').innerHTML=[[s/86400|0,'kun'],[s/3600%24|0,'soat'],[s/60%60|0,'daqiqa'],[s%60,'soniya']].map(v=>`<div><b>${v[0]}</b>${v[1]}</div>`).join('')}
+tick();setInterval(tick,1000);
+$('copy').onclick=async e=>{try{await navigator.clipboard.writeText('5614686811017600');e.target.textContent='Nusxalandi ✓'}catch(_){getSelection().selectAllChildren($('num'));e.target.textContent='Qo‘lda nusxalang'}};
+
+const cv=document.createElement('canvas');cv.width=cv.height=240;const g=cv.getContext('2d'),col=['#b5174f','#e0a526','#0c6e6a','#5b1a78','#fff1cf','#d9412b'];
+for(let i=0;i<12;i++){g.fillStyle=col[i%6];g.fillRect(i*20,0,20,240)}
+for(let i=0;i<12;i++)for(let y=0;y<240;y+=3){const w=Math.abs((y+i%2*60)%120-60)/3;g.fillStyle=col[(i+2)%6];g.fillRect(i*20+10-w/2+Math.random()*5-2,y,w,3)}
+document.documentElement.style.setProperty('--atlas',`url(${cv.toDataURL()})`);
+const ring=(n,r,rx,ry,f)=>Array.from({length:n},(_,i)=>`<ellipse cx="0" cy="${-r}" rx="${rx}" ry="${ry}" fill="${f}" stroke="#ffe9a8" transform="rotate(${i*360/n})"/>`).join('');
+document.querySelectorAll('.suz').forEach(e=>e.innerHTML=ring(24,86,7,13,'#0c6e6a')+ring(12,66,13,22,'#b5174f')+ring(12,62,5,11,'#e0a526')+'<circle r="44" fill="#7a0f4a"/>'+ring(8,27,10,18,'#d9412b')+'<circle r="16" fill="#e0a526"/>');
+for(let i=0;i<18;i++){const f=document.createElement('i');f.className='f';f.textContent=['❀','✦','❁'][i%3];f.style.cssText=`left:${Math.random()*97}%;animation-duration:${7+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.append(f)}
+$('open').onclick=()=>{$('l').style.transform='translateX(-105%)';$('r').style.transform='translateX(105%)';$('open').remove()};
+</script></body></html>
